@@ -1,18 +1,40 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Ignore build directories and output files
+/build/
+/dist/
+/out/
+/node_modules/
 
-# Other files and folders
-.settings/
+# Personal or environment-specific files
+.env
+.vscode/
+.idea/
+*.local
+*.log
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Specific executables
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# MacOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows System Files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE specific directories and files
+.vscode/
+*.code-workspace
+*.sublime-workspace
+
+# Python-specific files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
